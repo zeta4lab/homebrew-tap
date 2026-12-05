@@ -1,0 +1,45 @@
+name: Formula Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: macos-15
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+      HOMEBREW_NO_ANALYTICS: "1"
+    steps:
+      - name: Checkout tap
+        uses: actions/checkout@v4
+
+      - name: Audit formulas
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          formulas=(Formula/*.rb)
+          if [ "${#formulas[@]}" -eq 0 ]; then
+            echo "No formulas present yet; skipping brew audit."
+            exit 0
+          fi
+
+          for f in "${formulas[@]}"; do
+            ruby -c "$f"
+          done
+
+          TAP_DIR="$(brew --repository)/Library/Taps/zeta4lab/homebrew-tap"
+          mkdir -p "$(dirname "$TAP_DIR")"
+          rm -rf "$TAP_DIR"
+          ln -s "$PWD" "$TAP_DIR"
+
+          for f in "${formulas[@]}"; do
+            name="$(basename "$f" .rb)"
+            brew style --formula "zeta4lab/tap/${name}"
+            brew audit --strict --formula "zeta4lab/tap/${name}"
+          done
