@@ -2,8 +2,10 @@
 class Zeta4g < Formula
   desc "Graph database server (Base edition), CLI, and MCP bridge"
   homepage "https://zeta4.net"
-  version "0.33.0"
   license :cannot_represent
+
+  depends_on arch: :arm64
+  depends_on :linux
 
   on_linux do
     on_arm do
@@ -22,9 +24,6 @@ class Zeta4g < Formula
     end
   end
 
-  depends_on arch: :arm64
-  depends_on :linux
-
   def install
     bin.install "bin/zeta4gd"
     doc.install Dir["docs/*"]
@@ -41,19 +40,22 @@ class Zeta4g < Formula
     end
   end
 
-  def post_install
-    (var/"zeta4g").mkpath
-    (var/"log/zeta4g").mkpath
-    chmod 0700, var/"zeta4g"
-    chmod 0700, var/"log/zeta4g"
+  post_install_steps do
+    mkdir_p "zeta4g", base: :var
+    mkdir_p "log/zeta4g", base: :var
+    set_permissions "zeta4g", "0700", base: :var, recursive: false
+    set_permissions "log/zeta4g", "0700", base: :var, recursive: false
   end
 
   service do
     run [
       opt_bin/"zeta4gd",
-      "--config-dir", var/"zeta4g/config",
-      "--data-dir", var/"zeta4g/databases",
-      "--log-dir", var/"log/zeta4g",
+      "--config-dir",
+      var/"zeta4g/config",
+      "--data-dir",
+      var/"zeta4g/databases",
+      "--log-dir",
+      var/"log/zeta4g",
     ]
     environment_variables ZETA4G_HOME: var/"zeta4g"
     keep_alive true
