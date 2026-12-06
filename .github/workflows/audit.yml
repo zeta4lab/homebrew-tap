@@ -40,6 +40,7 @@ jobs:
           mkdir -p "$(dirname "$TAP_DIR")"
           rm -rf "$TAP_DIR"
           ln -s "$PWD" "$TAP_DIR"
+          brew trust zeta4lab/tap
 
           for f in "${formulas[@]}"; do
             ruby -c "$f"
@@ -74,6 +75,7 @@ jobs:
           mkdir -p "$(dirname "$TAP_DIR")"
           rm -rf "$TAP_DIR"
           ln -s "$PWD" "$TAP_DIR"
+          brew trust zeta4lab/tap
 
           for f in "${formulas[@]}"; do
             ruby -c "$f"
