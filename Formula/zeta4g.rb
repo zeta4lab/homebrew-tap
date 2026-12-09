@@ -1,4 +1,4 @@
-# Generated from signed release-manifest.json (v0.35.0). Do not edit manually.
+# Generated from signed release-manifest.json (v0.35.1). Do not edit manually.
 class Zeta4g < Formula
   desc "Graph database server (Base), CLI, MCP bridge, and RAG indexer"
   homepage "https://zeta4.net"
@@ -9,22 +9,22 @@ class Zeta4g < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.0/zeta4g-base-0.35.0-linux-aarch64.tar.gz"
-      sha256 "64ed3b77d52ccf1e46f667f9df56ce949426da47672fc21ab8cbc1d833a03388"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.1/zeta4g-base-0.35.1-linux-aarch64.tar.gz"
+      sha256 "6886398231dd4e577d04cdc1c70b8c1bce1d509aaa0a38cc3f8eef411cc9b59b"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.0/zeta4g-cli-0.35.0-linux-aarch64.tar.gz"
-        sha256 "f78674989de8cc0201f92dcd4fd29ce4fafcb3781bba642b08a2d430519f59fb"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.1/zeta4g-cli-0.35.1-linux-aarch64.tar.gz"
+        sha256 "5b37181a4d5260ec30424eff9651bb85de2e977b36a40f98355a47cd035eb7b2"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.0/zeta4g-mcp-0.35.0-linux-aarch64.tar.gz"
-        sha256 "911933f61e95ecbf6b502f74f167d0166e4a181269341c39f3ea45aff3b21a0b"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.1/zeta4g-mcp-0.35.1-linux-aarch64.tar.gz"
+        sha256 "3fe7d8cee701bbcb9441d056baf6480b97a16bd287b09beb59066d42e8cb7ebe"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.0/zeta4g-index-0.35.0-linux-aarch64.tar.gz"
-        sha256 "77fae8f6d0bc814d4fa49b972b6ee0c12f5e1bb58e938ec8e56d6177e0bbf032"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.35.1/zeta4g-index-0.35.1-linux-aarch64.tar.gz"
+        sha256 "0dae2987b944f702d61637674813590f56143208e0a1e15a9f631a6713579eaa"
       end
     end
   end
