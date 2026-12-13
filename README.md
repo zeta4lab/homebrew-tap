@@ -3,11 +3,14 @@
 Install [Zeta4G](https://zeta4.net) Base Edition on Apple Silicon Macs, Linux ARM64 or Linux x86_64. Intel Macs are unsupported.
 
 ```bash
+brew update
 brew install zeta4lab/tap/zeta4g
 z4g server init --edition base
 z4g setup
 z4g setup --status
 ```
+
+If Homebrew reports `formula requires at least a URL`, your local tap may still contain the Linux ARM64-only Formula. Run `brew update` and retry the install. Keep your data directory and installation key. For an existing installation, follow the upgrade steps below.
 
 Review the [terms](https://license.zeta4.net/terms) and [privacy notice](https://license.zeta4.net/privacy). Enter your email at the prompt and paste the sign-in link into the same terminal. Keep the link and installation key private. The Base offer lasts 365 days from first issue. The running server renews the signed file automatically. Renewal does not restart the offer. After expiry and any applicable grace period, reads, backups and exports remain available.
 
