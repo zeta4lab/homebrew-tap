@@ -1,5 +1,4 @@
 name: Formula Audit
-
 on:
   push:
     branches: [main]
@@ -9,81 +8,38 @@ permissions:
   contents: read
 
 jobs:
-  audit-linux:
-    runs-on: ubuntu-24.04-arm
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-24.04-arm, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
     env:
       HOMEBREW_NO_AUTO_UPDATE: "1"
       HOMEBREW_NO_INSTALL_CLEANUP: "1"
       HOMEBREW_NO_ANALYTICS: "1"
     steps:
-      - name: Checkout tap
-        uses: actions/checkout@v4
-
-      - name: Install Homebrew (Linux ARM64)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Prepare Linux Homebrew
+        if: runner.os == 'Linux'
         run: |
+          set -euo pipefail
           if [ ! -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
             NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
           fi
           echo "/home/linuxbrew/.linuxbrew/bin" >> "$GITHUB_PATH"
-
-      - name: Audit Linux-compatible formulas
+      - name: Audit and test native installation
         run: |
           set -euo pipefail
-          shopt -s nullglob
-          formulas=(Formula/*.rb)
-          if [ "${#formulas[@]}" -eq 0 ]; then
-            echo "No formulas present yet; skipping Linux brew audit."
-            exit 0
-          fi
-
-          TAP_DIR="$(brew --repository)/Library/Taps/zeta4lab/homebrew-tap"
-          mkdir -p "$(dirname "$TAP_DIR")"
-          rm -rf "$TAP_DIR"
-          ln -s "$PWD" "$TAP_DIR"
+          tap="$(brew --repository)/Library/Taps/zeta4lab/homebrew-tap"
+          mkdir -p "$(dirname "$tap")"
+          ln -s "$PWD" "$tap"
           brew trust zeta4lab/tap
-
-          for f in "${formulas[@]}"; do
-            ruby -c "$f"
-            if grep -q "on_linux do" "$f"; then
-              name="$(basename "$f" .rb)"
-              brew style --formula "zeta4lab/tap/${name}"
-              brew audit --strict --formula "zeta4lab/tap/${name}"
-            fi
-          done
-
-  audit-macos:
-    runs-on: macos-15
-    env:
-      HOMEBREW_NO_AUTO_UPDATE: "1"
-      HOMEBREW_NO_INSTALL_CLEANUP: "1"
-      HOMEBREW_NO_ANALYTICS: "1"
-    steps:
-      - name: Checkout tap
-        uses: actions/checkout@v4
-
-      - name: Audit macOS-compatible formulas
-        run: |
-          set -euo pipefail
-          shopt -s nullglob
-          formulas=(Formula/*.rb)
-          if [ "${#formulas[@]}" -eq 0 ]; then
-            echo "No formulas present yet; skipping macOS brew audit."
-            exit 0
-          fi
-
-          TAP_DIR="$(brew --repository)/Library/Taps/zeta4lab/homebrew-tap"
-          mkdir -p "$(dirname "$TAP_DIR")"
-          rm -rf "$TAP_DIR"
-          ln -s "$PWD" "$TAP_DIR"
-          brew trust zeta4lab/tap
-
-          for f in "${formulas[@]}"; do
-            ruby -c "$f"
-            if grep -q "on_macos do" "$f"; then
-              name="$(basename "$f" .rb)"
-              brew style --formula "zeta4lab/tap/${name}"
-              brew audit --strict --formula "zeta4lab/tap/${name}"
-            else
-              echo "Skipping macOS audit for Linux-only formula: $f"
-            fi
-          done
+          ruby -c Formula/zeta4g.rb
+          brew style --formula zeta4lab/tap/zeta4g
+          brew audit --strict --formula zeta4lab/tap/zeta4g
+          brew install zeta4lab/tap/zeta4g
+          brew test zeta4lab/tap/zeta4g
