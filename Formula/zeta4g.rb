@@ -1,4 +1,4 @@
-# Generated from signed release-manifest.json (v0.38.1). Do not edit manually.
+# Generated from signed release-manifest.json (v0.39.0). Do not edit manually.
 class Zeta4g < Formula
   desc "Graph database server (Base), CLI, MCP bridge, and RAG indexer"
   homepage "https://zeta4.net"
@@ -8,64 +8,64 @@ class Zeta4g < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-base-0.38.1-darwin-aarch64.tar.gz"
-      sha256 "bd00aafcc02dfb25b3175093e6c16fddde8e39c583144b202e21140d46985c4d"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-base-0.39.0-darwin-aarch64.tar.gz"
+      sha256 "bde4c6600487dd669b7ab2c6534f6b854fa2e391d4f5ddd808bec6beb958f9fe"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-cli-0.38.1-darwin-aarch64.tar.gz"
-        sha256 "c210bc197e034766cf39194bdbc7605336dcca8fcf49315d6f3b7db450dbafbb"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-cli-0.39.0-darwin-aarch64.tar.gz"
+        sha256 "baccbd052444ced6829e66a2d13861ca87c853ff0de982d85bb392c3abed952c"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-mcp-0.38.1-darwin-aarch64.tar.gz"
-        sha256 "23c966e5ccc17979c05fe670eaac662ab5bab5471ab73a8175151c0a48f05a58"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-mcp-0.39.0-darwin-aarch64.tar.gz"
+        sha256 "6410205dafc98165932c0de4fa6eaf8757c5b34aaba9456700cadf14938b29c0"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-index-0.38.1-darwin-aarch64.tar.gz"
-        sha256 "df0180a5fdf49990ba1c8b4123a912f4c2d8ee4faa948df3e0ac422c761e3e6e"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-index-0.39.0-darwin-aarch64.tar.gz"
+        sha256 "de663472cfb750a84d7bded55e9641d623b0f79f1d38cd179a4928f0de631788"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-base-0.38.1-linux-aarch64.tar.gz"
-      sha256 "f8d0ec8756ef44b5e79613a49a36c7612e6cdd4269c8d30544de9cace41158cf"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-base-0.39.0-linux-aarch64.tar.gz"
+      sha256 "b881f18f793e78d1fdf6cdad462bf0e868e8e44305fae72246509b3dfcadf6d5"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-cli-0.38.1-linux-aarch64.tar.gz"
-        sha256 "2a687d3c0a4cb49e3d79b64d77c68525572fd1dcccb48dd3519aadf931bf33ce"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-cli-0.39.0-linux-aarch64.tar.gz"
+        sha256 "a84e3b1f05bf93925f4aec07a086fad8e2033fde27eddae95afe41832e8d643e"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-mcp-0.38.1-linux-aarch64.tar.gz"
-        sha256 "f91470d92204274e385e04b959d813957c5344f91aadf910d3dc757ab5d40e96"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-mcp-0.39.0-linux-aarch64.tar.gz"
+        sha256 "dbadd315112e96c13f271f1d078260a0e1c54ce232d61d452e6244313f0eb1bd"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-index-0.38.1-linux-aarch64.tar.gz"
-        sha256 "6868f47ad3aaa60d44d41ed872ea5dd72ff6771f570c0774bb43ce8f81509ddc"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-index-0.39.0-linux-aarch64.tar.gz"
+        sha256 "4016a56c8e065008661a4005e380648b350b910a58a923cd00bc349cfb5e7b28"
       end
     end
 
     on_intel do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-base-0.38.1-linux-x86_64.tar.gz"
-      sha256 "032ab417cca8cc9e904e48ca5e5a6e69071b35a904048cc3883e3d8ebbf2d55f"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-base-0.39.0-linux-x86_64.tar.gz"
+      sha256 "cc8c0a61025ddd82b17eec3a3aacc95b3580e957e2ba363eebcb737a32e6c814"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-cli-0.38.1-linux-x86_64.tar.gz"
-        sha256 "29a400c55bc4956de2b525d57a5c8d3077fd643ac92bc7c80f900be6d2625263"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-cli-0.39.0-linux-x86_64.tar.gz"
+        sha256 "9fd64d1772034057d441d9daffdb6283ef6719036f0115b8b26d435a7a63617a"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-mcp-0.38.1-linux-x86_64.tar.gz"
-        sha256 "2709ce754f9aefade3feadf1986638368a8f8ca3704e4f67e75a2c457e1bcb83"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-mcp-0.39.0-linux-x86_64.tar.gz"
+        sha256 "abf23f8f1aabcb0495395c74d172d338d86585dafb1f7c87eccaa653953c9ee1"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.38.1/zeta4g-index-0.38.1-linux-x86_64.tar.gz"
-        sha256 "309d7c05addf67d89f7f1d8280003bc0e3dee0383e5402d34b5deff96d007d36"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v0.39.0/zeta4g-index-0.39.0-linux-x86_64.tar.gz"
+        sha256 "8ddc6a747796fc973bf859736998aae6162c1acb7f2a99bb4790eb916c81716e"
       end
     end
   end
