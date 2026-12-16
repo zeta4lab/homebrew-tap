@@ -12,7 +12,15 @@ z4g setup --status
 
 If Homebrew reports `formula requires at least a URL`, your local tap may still contain the Linux ARM64-only Formula. Run `brew update` and retry the install. Keep your data directory and installation key. For an existing installation, follow the upgrade steps below.
 
-Review the [terms](https://license.zeta4.net/terms) and [privacy notice](https://license.zeta4.net/privacy). Enter your email at the prompt and paste the sign-in link into the same terminal. Keep the link and installation key private. The Base offer lasts 365 days from first issue. The running server renews the signed file automatically. Renewal does not restart the offer. After expiry and any applicable grace period, reads, backups and exports remain available.
+## Register and manage Base
+
+New registrations require v0.39.0 or later. In `z4g setup`, choose KRW or USD, review the [terms](https://license.zeta4.net/terms) and [privacy notice](https://license.zeta4.net/privacy), then confirm the international transfer. Enter your email and paste the sign-in link into the same terminal. Keep the link and installation key private.
+
+After verification, Polar receives your email, account ID, registration reference and selected currency to start one **365-day trial without a card**. The running server automatically refreshes your signed license. Refreshing it or reinstalling does not restart the trial.
+
+Without a payment method, the trial ends without a charge. To subscribe, sign in to [My license](https://license.zeta4.net/account/en/) and add billing details in Polar. If you subscribe during the trial, billing starts at trial end and repeats monthly until canceled. The price per device is US$5 or ₩7,000 in the currency you chose. Review taxes and the total in Polar.
+
+When access expires, you can still read, back up and export your data. Resuming in the 14 days after trial expiry starts billing immediately. See the [English guide](https://license.zeta4.net/base/en/) or [한국어 안내](https://license.zeta4.net/base/ko/) for billing, cancellation and support.
 
 ## Installed tools
 
@@ -25,7 +33,7 @@ Review the [terms](https://license.zeta4.net/terms) and [privacy notice](https:/
 
 ## Upgrading and running the service
 
-Back up your data and stop the service before upgrading. Run `brew update` and `brew upgrade zeta4lab/tap/zeta4g`. Keep existing internal v1 registrations in place. If you have no registration, run `z4g setup` before starting Base.
+Back up your data and stop the service before upgrading. Run `brew update` and `brew upgrade zeta4lab/tap/zeta4g`. Keep existing internal v1 registrations in place. For v2, check `z4g setup --status` before restarting. If you have no registration, run `z4g setup` before starting Base.
 
 Homebrew stores server data, configuration and enrollment under `$(brew --prefix)/var/zeta4g`. A standalone installation's `~/.zeta4g` directory is separate. Check any explicit `ZETA4G_HOME` setting before enrollment. Configure authentication and TLS for the service, then use `brew services start zeta4g` to start the server.
 
