@@ -1,5 +1,25 @@
 # Zeta4G Homebrew Tap
 
+## Server license and hosted services
+
+The [Apache-2.0 license](LICENSE) covers the tap definitions. The downloaded
+server has separate terms. After installation, see
+`$(brew --prefix)/share/doc/zeta4g/LICENSE`.
+
+Zeta4G server v1.0.0 ships under the [Registered Use License 1.2](https://github.com/zeta4lab/zeta4g-releases/blob/main/licenses/Registered-Use-1.2.txt).
+It requires registration and grants use for the registered user's own personal
+or business purposes. For third-party hosting or service provision, obtain
+separate written permission from the copyright owner.
+
+Server builds distributed under license 1.3 will expressly prohibit offering
+Zeta4G to third parties as SaaS, hosting, a managed service or a cloud service
+without separate written permission, whether paid or free. Personal or internal
+organizational use on infrastructure you control, including remote or cloud
+infrastructure, remains permitted subject to the applicable registration terms.
+Earlier grants and separately licensed components retain their original terms.
+
+## Install Base
+
 Install [Zeta4G](https://zeta4.net) Base Edition on Apple Silicon Macs, Linux ARM64 or Linux x86_64. Intel Macs are unsupported.
 
 ```bash
