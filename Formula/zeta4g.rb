@@ -1,4 +1,4 @@
-# Generated from signed release-manifest.json (v1.0.0). Do not edit manually.
+# Generated from signed release-manifest.json (v1.0.1). Do not edit manually.
 class Zeta4g < Formula
   desc "Graph database server (Base), CLI, MCP bridge, and RAG indexer"
   homepage "https://zeta4.net"
@@ -8,64 +8,64 @@ class Zeta4g < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-base-1.0.0-darwin-aarch64.tar.gz"
-      sha256 "2c202d280500837b39d589b52cb5b79c171b11c01893a127b4189bb2914561fb"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-base-1.0.1-darwin-aarch64.tar.gz"
+      sha256 "8bd3adb1d9fc29c4efa6e8e3f25c5c9381911ee802ae2e2c260dd82f1f9d7336"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-cli-1.0.0-darwin-aarch64.tar.gz"
-        sha256 "899c713c5a0182d8ee85fc94d819b7506502324794d645893c04b2b4b15498d5"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-cli-1.0.1-darwin-aarch64.tar.gz"
+        sha256 "f24f0a9c97108dfa391c98033daf9507210c8fe0c42bd3feef1603a92f1114b4"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-mcp-1.0.0-darwin-aarch64.tar.gz"
-        sha256 "a7dccd4e03262f67046979ec17cad3a0290f47a508a9d66f6f67e5c755c34ab2"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-mcp-1.0.1-darwin-aarch64.tar.gz"
+        sha256 "0c88f8f30f5296995d589e908746a3fca77912f5888fda8a06a6b11eaf6067b6"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-index-1.0.0-darwin-aarch64.tar.gz"
-        sha256 "50ca25eb9e82a83b049bf9880e9d31897e42223d7b7d034e6c851bfe378360a4"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-index-1.0.1-darwin-aarch64.tar.gz"
+        sha256 "1792f0076109efbb35afb5c87af87f7f00829ca45ab96af800d20fefa3f9a23c"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-base-1.0.0-linux-aarch64.tar.gz"
-      sha256 "44023a594712b18becb2a9e7aadf60cd7e4ae5236fe8d716b042f2062d9c70db"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-base-1.0.1-linux-aarch64.tar.gz"
+      sha256 "54da602d32eea81767aa2b8a65621f3b03532b4b65d284a28a2c22b4cb632649"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-cli-1.0.0-linux-aarch64.tar.gz"
-        sha256 "4657871ae28ea634e8f1d8c5ac3285e6512968d79c8e0c0524adbdadef70992c"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-cli-1.0.1-linux-aarch64.tar.gz"
+        sha256 "6bed24088f109628f4cdb73451fb65867f84eeccc4fd47c46ec1423e969935d9"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-mcp-1.0.0-linux-aarch64.tar.gz"
-        sha256 "59a5974dbf38096f34965d4a771e185e5bc3f718078a27465bd12401a0cf96c9"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-mcp-1.0.1-linux-aarch64.tar.gz"
+        sha256 "28833e5d7328709c1b8ecb5f48432a2c3e69ca9dc5f8f6238acced19e43843b7"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-index-1.0.0-linux-aarch64.tar.gz"
-        sha256 "e8d71ecf8cd1ac063317ddc20191eb1b362b7670a23fc922e335dac0f5c2510e"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-index-1.0.1-linux-aarch64.tar.gz"
+        sha256 "50e269d2b6e209f3c987041fa38c36a2c3915b517ee756ff18b9a82112d7c37e"
       end
     end
 
     on_intel do
-      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-base-1.0.0-linux-x86_64.tar.gz"
-      sha256 "612d7077b614287795ee73dcb41b895bb9a9e243289235d05e48b7a9047c057d"
+      url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-base-1.0.1-linux-x86_64.tar.gz"
+      sha256 "981fb62724b043b1c8b3aacf57d9d231c2ec7ff3ba922870a397b5e10a8c6c87"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-cli-1.0.0-linux-x86_64.tar.gz"
-        sha256 "6635e193baa497ab696690d4bc9ccc1e1f6f394a36aeff37274b85f407ec9bd0"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-cli-1.0.1-linux-x86_64.tar.gz"
+        sha256 "d473dd26d69817fa76bfeb8952fdb7178b0312fd272839b28308d62cdac5b39f"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-mcp-1.0.0-linux-x86_64.tar.gz"
-        sha256 "57252a35b2a6d8ba3f19d4eec0a5dce841d65412ad3124a3d7930e5dbc4cb8b2"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-mcp-1.0.1-linux-x86_64.tar.gz"
+        sha256 "af370d85017503869ddd4eb505e9b7f5bbd54ffe0b2aa33b78c0d67307488fd2"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.0/zeta4g-index-1.0.0-linux-x86_64.tar.gz"
-        sha256 "781d9fcdf1de4da2e9bb877c40ab60a8b5fb672ed1d45c21ad42fe574f50b99c"
+        url "https://github.com/zeta4lab/zeta4g-releases/releases/download/v1.0.1/zeta4g-index-1.0.1-linux-x86_64.tar.gz"
+        sha256 "ede554c415e4047214e75985ac209d281e710360916ee56d895203b1b075cf76"
       end
     end
   end
@@ -138,6 +138,11 @@ class Zeta4g < Formula
         #{opt_bin}/zeta4g-index dir ./docs --pattern '*.md' --database zeta4g --index knowledge --mode graphrag
         #{opt_bin}/zeta4g-index reindex ./docs --strategy incremental --dry-run
         #{opt_bin}/zeta4g-index embed "search query" --json
+
+      Review the server LICENSE included with this version.
+      Registration is for your own use. Obtain separate written permission
+      before offering third-party SaaS, hosting, managed or cloud services.
+      The tap's Apache-2.0 license applies to the formula definitions.
 
       License and third-party notices are installed under:
         #{doc}
