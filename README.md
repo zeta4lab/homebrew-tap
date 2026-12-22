@@ -1,8 +1,11 @@
+<img src="assets/zeta4g-badge.svg" alt="Zeta4G logo: a gray cat under a swirling night sky" width="128" height="128">
+
 # Zeta4G Homebrew Tap
 
 ## Server license and hosted services
 
-The [Apache-2.0 license](LICENSE) covers the tap definitions. The downloaded
+The [Apache-2.0 license](LICENSE) covers the tap definitions. It does not cover
+the Zeta4G name or logo, including `assets/zeta4g-badge.svg`. The downloaded
 server has separate terms. After installation, see
 `$(brew --prefix)/share/doc/zeta4g/LICENSE`.
 
