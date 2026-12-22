@@ -1,3 +1,5 @@
+<img src="assets/zeta4g-badge.svg" alt="Zeta4G logo: a gray cat under a swirling night sky" width="128" height="128">
+
 # Zeta4G Homebrew Tap
 
 ## Server license and hosted services
