@@ -1,4 +1,4 @@
-# Generated from signed release-manifest.json (v1.3.0). Do not edit manually.
+# Generated from signed release-manifest.json (v1.3.1). Do not edit manually.
 class Zeta4g < Formula
   desc "Graph database server (Base), CLI, MCP bridge, and RAG indexer"
   homepage "https://zeta4.net"
@@ -8,79 +8,79 @@ class Zeta4g < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-base-1.3.0-darwin-aarch64.tar.gz"
-      sha256 "f8da83f518007e8b8324a506835b15678725b07e11d8a373ac6d1e6dae2a59e4"
+      url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-base-1.3.1-darwin-aarch64.tar.gz"
+      sha256 "549246cb2d392797b6d5452e0625194051562779f5b700f0381500d0ae15a011"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-cli-1.3.0-darwin-aarch64.tar.gz"
-        sha256 "a4a7b360ae1cc3c245851f1d4013e1e906b5820aefcfdc48dcc0a0183e8a767c"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-cli-1.3.1-darwin-aarch64.tar.gz"
+        sha256 "0b7dd9828894d1da2c54b2ff9dc0c0c6862c6c11d4eebc4e8ad211fad8dd7e15"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-mcp-1.3.0-darwin-aarch64.tar.gz"
-        sha256 "99cb5c4e65dc526170270c3d17306cb3f50d6db9d4aaf0f6c5f703693706427c"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-mcp-1.3.1-darwin-aarch64.tar.gz"
+        sha256 "6135ca681ae158f8ff91dd0be1bde1081f0f1d605a9a60f2fb476a4e84aa1216"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-index-1.3.0-darwin-aarch64.tar.gz"
-        sha256 "cc71219be3771edc0358e6dad485cc0079aa1e7ff9d632e492417905a20a2a47"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-index-1.3.1-darwin-aarch64.tar.gz"
+        sha256 "51938a26a8c7526414513cb4da48264d53baeba54a9ee88372286e7478a5bf37"
       end
 
       resource "zeta4g-auth" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-auth-1.3.0-darwin-aarch64.tar.gz"
-        sha256 "3e7dc53072917baf9ca7fcdc12da4b51377f5eb2460d88d93ccae1fcaa31f203"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-auth-1.3.1-darwin-aarch64.tar.gz"
+        sha256 "d9ef7996639233f3464a9b4bdb0838529ce9e6f4646e21eb43ea8adc44a281a7"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-base-1.3.0-linux-aarch64.tar.gz"
-      sha256 "2d5dc15df47ffadb3c22296ac8d6a2c18a8efff37a91bbf6f555beb95c7aba34"
+      url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-base-1.3.1-linux-aarch64.tar.gz"
+      sha256 "8a5cb62fb5147e1689c6f58c80b3bcd00c156ba420da30601a63dd99a200b346"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-cli-1.3.0-linux-aarch64.tar.gz"
-        sha256 "525dca8cc4c135ef3e19afbca5a0de93dd2698b24103ab977c4606df87f017ed"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-cli-1.3.1-linux-aarch64.tar.gz"
+        sha256 "8ea797307d04c0406be77392d249b38ed68579bbf2c508f1d13309b036075420"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-mcp-1.3.0-linux-aarch64.tar.gz"
-        sha256 "25ba9ca1206174051c379994ba6e6f57f9c2fc63459c3b242044a891ab2ae367"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-mcp-1.3.1-linux-aarch64.tar.gz"
+        sha256 "5d239e04d94d0ec6339d1d47a0f1ca30545f405563b098b73eb06ef455e7a818"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-index-1.3.0-linux-aarch64.tar.gz"
-        sha256 "3ee9a691b78cfb0265459d0e56db88981d44e4796d2bb0032aaddedabfdf924e"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-index-1.3.1-linux-aarch64.tar.gz"
+        sha256 "917974c9fb1e07bed1144f6532628abf137fcc1c3ac9a8f62417f76db481083f"
       end
 
       resource "zeta4g-auth" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-auth-1.3.0-linux-aarch64.tar.gz"
-        sha256 "fcea64f0acd5ba2ff4329f679279842d5262a04e713dc7f5d4737fd4d25a94c3"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-auth-1.3.1-linux-aarch64.tar.gz"
+        sha256 "03f6836456e7e1a0b56d3a2bc64989b73887bdea6f36d88418d2842c30f37ca6"
       end
     end
 
     on_intel do
-      url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-base-1.3.0-linux-x86_64.tar.gz"
-      sha256 "6d7f77f0e1c70264d2fc23636e3e3ad1967afdddeeac603e9e552e7b2ff72df0"
+      url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-base-1.3.1-linux-x86_64.tar.gz"
+      sha256 "cce0e20967ccecd271397524e53005c08a258e328f5b5b23975400078aef8a08"
 
       resource "z4g" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-cli-1.3.0-linux-x86_64.tar.gz"
-        sha256 "7d59a7f8a1276514389a5c50ab8d93fd0ec60ef38ffd345f879c5a291c7a9049"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-cli-1.3.1-linux-x86_64.tar.gz"
+        sha256 "d18a0a349954b8b8d508109ed5e50406337bf0f2e119b5971e8c55832307047d"
       end
 
       resource "zeta4g-mcp" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-mcp-1.3.0-linux-x86_64.tar.gz"
-        sha256 "635d9f691f0f91a40caa375b1265fce67a6aaac17c811f96d0f01e5cd18d9325"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-mcp-1.3.1-linux-x86_64.tar.gz"
+        sha256 "9aecc2c7c085203bde0edc4f71f69de91cd14eb7d321079c1cc377cd8c996a30"
       end
 
       resource "zeta4g-index" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-index-1.3.0-linux-x86_64.tar.gz"
-        sha256 "bab6a80c8a736865e661cc17464bfce5b77a8dc79ab8427def793c21e4de3616"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-index-1.3.1-linux-x86_64.tar.gz"
+        sha256 "d058c3ab365b4ee4e332e0b49f11169bebfcd3f76274e7dfe071332ed0cf8979"
       end
 
       resource "zeta4g-auth" do
-        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.0/zeta4g-auth-1.3.0-linux-x86_64.tar.gz"
-        sha256 "80a2f28aa7b23e72d595c7b0a7594e91d1a1afe622bdf895b0affba15adaadf4"
+        url "https://github.com/zeta4lab/homebrew-tap/releases/download/v1.3.1/zeta4g-auth-1.3.1-linux-x86_64.tar.gz"
+        sha256 "72a15a8181bc1b1e1298380ba85a97103caf9152769ffe269cc3b6af402de176"
       end
     end
   end
