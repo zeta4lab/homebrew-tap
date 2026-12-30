@@ -9,7 +9,7 @@ the Zeta4G name or logo, including `assets/zeta4g-badge.svg`. The downloaded
 server has separate terms. After installation, see
 `$(brew --prefix)/share/doc/zeta4g/LICENSE`.
 
-Zeta4G server v1.0.1 requires registration under the
+Zeta4G Base releases v1.0.1 through v1.9.0 require registration under the
 [Registered Use License 1.3](./licenses/Registered-Use-1.3.txt).
 Registered users may run it locally or on remote or cloud infrastructure they
 control for personal or internal organizational use. Offering Zeta4G or its
@@ -50,12 +50,27 @@ When access expires, you can still read, back up and export your data. Resuming 
 | --- | --- |
 | `zeta4gd` | Base database server |
 | `z4g` | CLI, enrollment and administration |
-| `zeta4g-mcp` | MCP bridge launched by your client over stdio |
+| `zeta4g-mcp` | MCP bridge for local stdio or remote Streamable HTTP |
 | `zeta4g-index` | Document indexing and embedding |
+| `zeta4g-auth` | Optional OAuth authorization server for remote MCP access. Start it separately. |
+
+## Connect a personal GitHub repository
+
+[Base v1.9.0](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.9.0) and
+[Pantry 0.6.0](https://github.com/zeta4lab/zeta4g-plugins/releases/tag/v0.6.0)
+let Codex, Claude Code and Antigravity CLI share a personal project. With
+personal OAuth write access, approve the parent folder and GitHub owner in
+your account. On the first development request, Pantry verifies the repository
+and uses its existing project or creates an empty one. Manual mappings take
+priority. Connecting a repository does not enable automatic memory saving.
+
+See the [personal OAuth setup guide](https://github.com/zeta4lab/homebrew-tap/wiki/Remote-Personal-OAuth-and-Memory-MCP).
 
 ## Upgrading and running the service
 
-Back up your data and stop the service before upgrading. Run `brew update` and `brew upgrade zeta4lab/tap/zeta4g`. Keep existing internal v1 registrations in place. For v2, check `z4g setup --status` before restarting. If you have no registration, run `z4g setup` before starting Base.
+1. Back up your data. If you run remote personal OAuth, also back up the authorization database, its record key and service configuration. Exclude folders that should stay local before enabling automatic connections. Earlier releases did not record past repository removals.
+2. Stop your services, then run `brew update` and `brew upgrade zeta4lab/tap/zeta4g`. Keep existing internal v1 registrations in place. For v2, check `z4g setup --status` before restarting. If you have no registration, run `z4g setup` before starting Base.
+3. Start Base first. If you run remote personal OAuth, bring up `zeta4g-mcp` and then `zeta4g-auth`. Update Pantry last. If you remove a manual mapping in v1.9.0, automatic reconnection stays blocked until you register that repository again.
 
 Homebrew stores server data, configuration and enrollment under `$(brew --prefix)/var/zeta4g`. A standalone installation's `~/.zeta4g` directory is separate. Check any explicit `ZETA4G_HOME` setting before enrollment. Configure authentication and TLS for the service, then use `brew services start zeta4g` to start the server.
 
