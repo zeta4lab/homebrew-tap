@@ -9,7 +9,7 @@ the Zeta4G name or logo, including `assets/zeta4g-badge.svg`. The downloaded
 server has separate terms. After installation, see
 `$(brew --prefix)/share/doc/zeta4g/LICENSE`.
 
-Zeta4G Base releases v1.0.1 through v1.9.0 require registration under the
+Zeta4G Base releases v1.0.1 through v1.9.1 require registration under the
 [Registered Use License 1.3](./licenses/Registered-Use-1.3.txt).
 Registered users may run it locally or on remote or cloud infrastructure they
 control for personal or internal organizational use. Offering Zeta4G or its
@@ -68,9 +68,11 @@ See the [personal OAuth setup guide](https://github.com/zeta4lab/homebrew-tap/wi
 
 ## Upgrading and running the service
 
+[Base v1.9.1](https://github.com/zeta4lab/homebrew-tap/releases/tag/v1.9.1) fixes a case where a timed-out Cypher statement could leave writes behind. Pending writes roll back if the deadline expires before commit. A commit already in progress can still finish. The storage format is unchanged.
+
 1. Back up your data. If you run remote personal OAuth, also back up the authorization database, its record key and service configuration. Exclude folders that should stay local before enabling automatic connections. Earlier releases did not record past repository removals.
 2. Stop your services, then run `brew update` and `brew upgrade zeta4lab/tap/zeta4g`. Keep existing internal v1 registrations in place. For v2, check `z4g setup --status` before restarting. If you have no registration, run `z4g setup` before starting Base.
-3. Start Base first. If you run remote personal OAuth, bring up `zeta4g-mcp` and then `zeta4g-auth`. Update Pantry last. If you remove a manual mapping in v1.9.0, automatic reconnection stays blocked until you register that repository again.
+3. Start Base first. If you run remote personal OAuth, bring up `zeta4g-mcp` and then `zeta4g-auth`. Update Pantry last. If you remove a manual mapping in v1.9.0 or later, automatic reconnection stays blocked until you register that repository again.
 
 Homebrew stores server data, configuration and enrollment under `$(brew --prefix)/var/zeta4g`. A standalone installation's `~/.zeta4g` directory is separate. Check any explicit `ZETA4G_HOME` setting before enrollment. Configure authentication and TLS for the service, then use `brew services start zeta4g` to start the server.
 
